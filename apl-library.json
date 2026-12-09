@@ -1,20 +1,20 @@
 {
-  "name": "aioaws",
-  "package": "aioaws",
-  "version": "1.0.0",
-  "title": "مكتبة aioaws — مكتبة aioaws للغة APL للغة APL",
-  "description": "مكتبة aioaws للغة APL. كلمات عربية للغة APL تلف حزمة aioaws.",
-  "entry": "aioaws_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "aioaws"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "aioaws"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-aioaws"
+ "name": "aioaws",
+ "package": "aioaws",
+ "version": "1.0.0",
+ "title": "مكتبة aioaws للغة APL",
+ "description": "مكتبة aioaws للغة APL. كلمات عربية للغة APL تلف حزمة aioaws.",
+ "entry": "aioaws_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "aioaws"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "aioaws"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-aioaws"
 }
