@@ -3,7 +3,7 @@
  "package": "aioaws",
  "version": "1.0.0",
  "title": "مكتبة aioaws للغة APL",
- "description": "مكتبة aioaws للغة APL. كلمات عربية للغة APL تلف حزمة aioaws.",
+ "description": "التعامل مع خدمات AWS غير المتزامنة بأسماء عربية: حذف الملفات على S3 وإعداداته.",
  "entry": "aioaws_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
